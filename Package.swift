@@ -1,4 +1,4 @@
-// swift-tools-version:5.0
+// swift-tools-version:5.9
 
 /**
  *  Warhol
@@ -11,7 +11,8 @@ import PackageDescription
 let package = Package(
     name: "Warhol",
     platforms: [
-      .iOS(.v11)],
+        .iOS(.v12),
+    ],
     products: [
         .library(
             name: "Warhol",

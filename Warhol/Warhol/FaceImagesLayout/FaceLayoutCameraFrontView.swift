@@ -52,6 +52,6 @@ final class FaceLayoutCameraFrontView: UIView, CameraFrontView {
 
     layout.image.draw(in: offsetAdjustedRect.increaseRect(byPercentageWidth: layout.sizeRatio.width,
                                                           byPercentageHeight: layout.sizeRatio.height))
-    //context.draw(layout.image.cgImage!, in: rect.increaseRect(byPercentageWidth: 1, byPercentageHeight: 4))
+    // context.draw(layout.image.cgImage!, in: rect.increaseRect(byPercentageWidth: 1, byPercentageHeight: 4))
   }
 }

@@ -17,7 +17,7 @@ public protocol CameraFrontView: UIView {
   var viewModel: FaceViewModel? { get set }
 }
 
-public protocol CameraFaceDetectionDelegate: class {
+public protocol CameraFaceDetectionDelegate: AnyObject {
   func faceViewModelDidUpdate(_ viewModel: FaceViewModel)
   func errorDidHappenWhenUpdating(_ error: WarholError)
 }
